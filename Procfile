@@ -1,0 +1,1 @@
+web: gunicorn hos_elb.wsgi:application
